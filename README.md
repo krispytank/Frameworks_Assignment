@@ -22,4 +22,15 @@ years had 1 publications.
 
 How to handle data in pandas and visualize using streamlit.
 
+## Dataset file
 
+The csv file used in this project has a file size of 1.65 Gb of size 
+and the limit for github projects is 100 mbs per upload. 
+
+For setup download the file from this link "https://www.kaggle.com/datasets/allen-institute-for-ai/CORD-19-research-challenge"
+
+Download the metadata.csv file extract it and place the csv file in the same project folder to be able execute the project and visualize the data
+
+## Running the project
+
+After setting up the project, run "streamlit run app.py" withouth the quotation marks.
